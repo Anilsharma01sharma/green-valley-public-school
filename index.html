@@ -88,7 +88,7 @@ nav .btn{margin-left:8px;min-height:42px;padding:0 18px}
  <div class="bar">
   <a class="brand" href="#home" aria-label="Green Valley Public School, Shiwan: home"><img src="img/logo.jpg" width="48" height="48" alt=""><span><b>Green Valley Public School</b><small>SHIWAN · KUMARSAIN</small></span></a>
   <button class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav id="nav" aria-label="Main"><a href="#about">About</a><a href="#events">News &amp; Events</a><a href="#achievements">Achievements</a><a href="#life">Student Life</a><a href="#contact">Contact</a><a class="btn o" href="#admissions">ADMISSIONS</a></nav>
+  <nav id="nav" aria-label="Main"><a href="#about">About</a><a href="#staff">Staff</a><a href="#events">News &amp; Events</a><a href="#achievements">Achievements</a><a href="#life">Student Life</a><a href="#contact">Contact</a><a class="btn o" href="#admissions">ADMISSIONS</a></nav>
  </div>
 </header>
 
@@ -163,11 +163,31 @@ nav .btn{margin-left:8px;min-height:42px;padding:0 18px}
    <p class="lead" style="margin-bottom:14px">Set among the orchards and ridges of Kumarsain, Green Valley Public School gives hill children an education that stands beside any town school. Lessons follow the NCERT pattern and are taught with smart-class support, so concepts are seen as well as heard.</p>
    <p style="margin:0 0 10px">Beyond the classroom, our students debate at district level, build science models, play inter-school tournaments and lead our cultural celebrations. Through all of it we hold on to <i>sanskar</i>: respect, discipline and kindness, learned every day.</p>
    <div class="sign"><div><b>Sunil Kumar</b><small>MANAGING DIRECTOR</small></div><div><b>Rinki Mehta</b><small>PRINCIPAL</small></div></div>
-   <div class="staff" aria-label="Teachers"><span>Hitesh Sharma</span><span>Pyare Lal</span><span>Ravinder Kumar</span><span>Yashwant Bali</span><span>Ankit Verma</span><span>Nivedita Thakur</span><span>Neelam</span><span>Surekha Sharma</span><span>Anju Mangal</span><span>Neha</span></div>
   </div>
  </div>
 </section>
 
+
+<style>
+.team{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,200px),1fr));gap:18px;margin-top:8px}
+.mem{background:var(--paper);border:1px solid var(--line);text-align:center;padding:22px 14px 18px}
+.mem .ph{width:116px;height:116px;margin:0 auto 14px;border-radius:50%;border:3px solid var(--gold);overflow:hidden;background:var(--navy);display:grid;place-items:center;color:var(--gold);font:600 38px "Cormorant Garamond",serif}
+.mem .ph img{width:100%;height:100%;object-fit:cover}
+.mem b{display:block;font:600 22px/1.15 "Cormorant Garamond",serif}
+.mem small{display:block;color:var(--goldd);font-size:13.5px;font-weight:600;margin-top:4px}
+.mem.lead{background:var(--navy);color:#fffff0;border-color:var(--navy)}.mem.lead small{color:var(--gold)}
+.teamphoto{margin:0 0 30px}.teamphoto img{width:100%;max-height:440px;object-fit:cover;display:block}
+.teamphoto figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+</style>
+<section class="band" id="staff" style="padding-top:0">
+ <div class="wrap">
+  <div class="eye">Our Staff</div>
+  <h2>The people behind every lesson</h2>
+  <p class="lead">An experienced, caring team that knows every child by name.</p>
+  <figure class="teamphoto"><img src="img/p54.jpg" alt="Green Valley Public School teaching staff" loading="lazy"><figcaption>Our teaching staff at the Shiwan campus</figcaption></figure>
+  <div class="team" id="team"></div>
+ </div>
+</section>
 <style>
 .pillars{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
 .pil{border:1px solid rgba(197,179,88,.3);background:var(--navy2);padding:26px;position:relative}
@@ -342,7 +362,7 @@ details{border-bottom:1px solid var(--line);padding:14px 0}summary{cursor:pointe
 </main>
 
 <style>
-footer{background:#071a36;color:#c3cbe0;padding:48px max(5vw,16px) 22px;font-size:15px}
+footer{background:#071a36;color:#c3cbe0;padding:48px max(5vw,16px) 96px;font-size:15px}
 .fgrid{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(2,minmax(0,1fr));gap:30px}
 footer h4{color:#fffff0;font:600 20px "Cormorant Garamond",serif;margin:0 0 12px}footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}footer a{text-decoration:none}footer a:hover{color:var(--gold)}
 .fbot{border-top:1px solid #24385e;margin-top:32px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13.5px}
@@ -362,12 +382,30 @@ footer h4{color:#fffff0;font:600 20px "Cormorant Garamond",serif;margin:0 0 12px
  </div>
 </footer>
 
+
+<style>
+.fab{position:fixed;right:18px;bottom:18px;z-index:40;display:grid;gap:12px}
+.fab a{display:flex;align-items:center;gap:10px;min-height:54px;padding:0 18px 0 14px;border-radius:999px;color:#fff;text-decoration:none;font:600 15px Geist,sans-serif;box-shadow:0 8px 22px rgba(0,0,0,.28)}
+.fab svg{width:28px;height:28px;flex:none}
+.fab .wa{background:#25d366}.fab .call{background:var(--navy);border:1.5px solid var(--gold)}
+@media(max-width:600px){.fab a span{display:none}.fab a{width:56px;padding:0;justify-content:center}}
+@media(prefers-reduced-motion:no-preference){.fab .wa{animation:pulse 2.4s ease-in-out infinite}@keyframes pulse{50%{box-shadow:0 0 0 10px rgba(37,211,102,.18),0 8px 22px rgba(0,0,0,.28)}}}
+</style>
+<div class="fab" aria-label="Contact the school">
+ <a class="wa" id="fab-whatsapp" href="https://wa.me/919625094678?text=Hello%20Green%20Valley%20Public%20School%2C%20I%20would%20like%20to%20know%20about%20admissions." aria-label="Chat on WhatsApp: 096250 94678"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.6-1.5l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.2 2.8 6.5 6.5 0 0 0 1.4 3.4 14.8 14.8 0 0 0 5.7 5c2.1.9 2.9 1 4 .8a3.4 3.4 0 0 0 2.2-1.6 2.8 2.8 0 0 0 .2-1.6c-.1-.1-.3-.2-.6-.4z"/></svg><span>WhatsApp us</span></a>
+ <a class="call" id="fab-call" href="tel:+919625094678" aria-label="Call the school: 096250 94678"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#c5b358" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg><span>Call 096250 94678</span></a>
+</div>
 <div id="lb" role="dialog" aria-modal="true" aria-label="Photo"><button type="button" id="lbx" aria-label="Close">✕</button><img id="lbi" alt=""></div>
 
 <script>
 {
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+
+const team=[["Sunil Kumar","Managing Director","",1],["Rinki Mehta","Principal","",1],["Hitesh Sharma","Teacher",""],["Pyare Lal","Teacher",""],["Ravinder Kumar","Teacher",""],["Yashwant Bali","Teacher",""],["Ankit Verma","Teacher",""],["Nivedita Thakur","Teacher",""],["Neelam","Teacher",""],["Surekha Sharma","Teacher",""],["Anju Mangal","Teacher",""],["Neha","Teacher",""]];
+const ini=n=>n.split(" ").map(w=>w[0]).join("").slice(0,2);
+$('team').innerHTML=team.map(([n,d,img,l])=>`<div class="mem${l?' lead':''}"><div class="ph">${img?`<img src="img/staff/${esc(img)}" alt="${esc(n)}" loading="lazy">`:esc(ini(n))}</div><b>${esc(n)}</b><small>${esc(d)}</small></div>`).join('');
 
 const t="<span>ADMISSIONS OPEN 2027–28</span>•<span>ENQUIRE NOW: 096250 94678</span>•<span>ANNUAL FUNCTION 2026 HIGHLIGHTS</span>•";
 document.querySelector('.tick div').innerHTML=t.repeat(6);
